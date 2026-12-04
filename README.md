@@ -14,7 +14,6 @@ I build end-to-end data pipelines and computer-vision models, and I care about t
 | [**nhs-data-engineering**](https://github.com/Faisalhassan903/nhs-data-engineering) | NHS England A&E pipeline: automated ingestion and cleaning, PostgreSQL staging and dimensional warehouse, Power BI reporting | Python · pandas · PostgreSQL · Power BI |
 | [**Smart-Retinal-Camera-AI**](https://github.com/Faisalhassan903/Smart-Retinal-Camera-AI) | Diabetic retinopathy experiments on APTOS 2019, with a focus on dataset integrity and image quality. Research only, not clinically validated | Python · PyTorch |
 | [**PolypVision-AI**](https://github.com/Faisalhassan903/PolypVision-AI) | From-scratch U-Net for polyp segmentation on Kvasir-SEG, with reproducible training and failure analysis | PyTorch · computer vision |
-| [**Contractlens**](https://github.com/Faisalhassan903/Contractlens) | Document-intelligence API: ask questions of compliance documents and get answers with source citations | FastAPI · LangChain · LLMs · vector search |
 | [**ai-vision-platform**](https://github.com/Faisalhassan903/ai-vision-platform) | Real-time video analytics web platform · [live demo](https://ai-vision-platform.vercel.app) | TypeScript · YOLO |
 
 ### Latest
